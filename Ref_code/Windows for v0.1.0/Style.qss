@@ -1,0 +1,19 @@
+/* estilo.qss */
+QMainWindow {
+    background-color: rgba(50,198,236,180);
+    color: white;
+    font-family: 'Bahnschrift Condensed';
+    font-size: 12pt;
+}
+QPushButton {
+    background-color: none;
+    color: white;
+    border: 1px solid #f0f0f0;
+    padding: 2px;
+    margin: 2px;
+    border-radius: 3px;
+}
+QPushButton:pressed {
+    background-color: rgb(48,198,236);
+    border: 1px double rgb(212,236,241);
+}

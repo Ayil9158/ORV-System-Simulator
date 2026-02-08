@@ -1,0 +1,62 @@
+/* padding: TOP RIGHT BOTTOM LEFT; */
+
+QWidget{
+    background-color: rgba(50,198,236,180);
+    /* background-color: #24aaec; */
+    color: white;
+    font-family: 'Bahnschrift Condensed';
+    font-size: 12pt;
+}
+
+QWidget#TopContainer {
+    background-color: rgba(92,198,225,180);
+    padding-left: 40%;
+}
+
+QWidget#BodyContainer{
+    background:none;
+    margin-top: 5px;
+    border-top: 2px solid white;
+    margin-bottom: 100px;
+}
+
+QLabel#LargeTitle {
+    font-size: 15pt;
+    text-align: right;
+    padding-left: 33%;
+}
+
+QLabel#ShortTitle {
+    font-size: 15pt;
+    text-align: right;
+    padding-left: 20%;
+}
+
+QPushButton {
+    background-color: none;
+    color: white;
+    border: 1px solid #f0f0f0;
+    padding: 2px;
+    margin: 2px;
+    border-radius: 3px;
+}
+
+QPushButton:hover {
+    background-color: rgb(48,198,236);
+    border: 1px double rgb(212,236,241);
+}
+
+QLabel {
+    background-color: none;
+    /* border: 1px solid red; */
+    padding: 0px;
+    /* line-height: 1.2; */
+}
+
+QComboBox {
+    background-color: rgba(48,198,236,180);
+    color: white;
+    border: 1px solid white;
+    margin: 5px;
+    padding: 5px;
+}
